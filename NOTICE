@@ -1,0 +1,26 @@
+DCC-MCP FigCraft
+
+This independent adapter is MIT licensed. It does not ship an upstream runtime,
+font, icon, library, asset or trademark and does not depend on an aggregate Craft
+package or another product adapter.
+
+The local official-SDK transport, Core server/Skill, CLI discovery and POSIX
+workspace patterns are adapted with attribution from the MIT-licensed independent
+dcc-mcp-soundcraft implementation at d9bb1aeeae4e925e86dbf9752c62c8326eaa98a8.
+Product policy, native static-document validation and acceptance belong to this
+package. Later shared extraction remains the Core/SDK owners' responsibility.
+
+Official FigCraft v0.10.0 source is pinned to
+80f916326fb94f3a88cb24e64f396f564a0ebc06. Its root code is MIT OR Apache-2.0.
+The original root LICENSE-MIT, LICENSE-APACHE and NOTICE are kept under
+docs/upstream. Embedded release fonts, dependency components, certificate lists
+and trademarks retain their separate terms. No all-components-free or general
+redistribution clearance is asserted.
+
+Acceptance artwork consists of original authored geometry and text under this
+adapter's MIT license; it is an interoperability sample, not a final campaign.
+
+Exact validated-byte publication is locally adapted from the independent MIT
+dcc-mcp-effectcraft workspace helper; primary/cleanup lifecycle diagnostics follow
+the reviewed independent MIT dcc-mcp-gridcraft helper. No sibling package is a
+runtime dependency and no shared framework or source owner is changed.
