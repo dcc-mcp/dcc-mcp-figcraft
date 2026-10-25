@@ -1,0 +1,36 @@
+{
+  "repository": "storytold/figcraft",
+  "tag": "v0.10.0",
+  "source_commit": "80f916326fb94f3a88cb24e64f396f564a0ebc06",
+  "archive": "figcraft-0.10.0-linux-x86_64.tar.gz",
+  "archive_bytes": 88888910,
+  "archive_sha256": "b3e2ffdab54d203a3f6ed1a0018b8325300bd22dbed6a02f0af6757f3eb669da",
+  "checksum_file_sha256": "cdac61b03b6990a80795de7d0dee16492bba5c0ca86e19930052241bdf6ef789",
+  "archive_members": 65,
+  "selected_members": [
+    {
+      "member": "figcraft-0.10.0-linux-x86_64/bin/figcraft-cli",
+      "bytes": 78163712,
+      "sha256": "068f270574ff2cfe58c7b38bb75f88757fb1e2d3d268b2824a8f9062b27bc7d0"
+    },
+    {
+      "member": "figcraft-0.10.0-linux-x86_64/share/doc/figcraft/LICENSE-APACHE",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "member": "figcraft-0.10.0-linux-x86_64/share/doc/figcraft/LICENSE-MIT",
+      "bytes": 1100,
+      "sha256": "360c12b61568ef50808e731c98ae84110ea6f674dc34ac1ecb05d7abb9a6079a"
+    },
+    {
+      "member": "figcraft-0.10.0-linux-x86_64/share/doc/figcraft/NOTICE",
+      "bytes": 2566,
+      "sha256": "85c1df10470b1a4a783585cc4c39b0c5ee7c907b662d3a0ca6767c9e2339764f"
+    }
+  ],
+  "vendor_executed": false,
+  "runtime_installed": false,
+  "cli_extracted_to_disk": false,
+  "newer_release_observed_not_qualified": "v0.11.2"
+}

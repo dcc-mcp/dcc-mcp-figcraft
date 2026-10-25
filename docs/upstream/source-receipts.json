@@ -1,0 +1,211 @@
+{
+  "repository": "storytold/figcraft",
+  "tag": "v0.10.0",
+  "commit": "80f916326fb94f3a88cb24e64f396f564a0ebc06",
+  "vendor_executed": false,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 9713,
+      "sha256": "bb4680b3bdc505a6469fe186d896de7e024c7c5c1e896ab10f29c3db495e4750",
+      "github_blob_sha": "b2384311a01ecdcf8d51fb5d014ab4639e44a277",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/AGENTS.md"
+    },
+    {
+      "path": "README.md",
+      "bytes": 30198,
+      "sha256": "6770f6268468c67dfc46b2c35b5fc5c09d84278f13b2879da366bd3b445af6ef",
+      "github_blob_sha": "ebbf7fa03cc706f7192c1719b8fbd58a614066b8",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/README.md"
+    },
+    {
+      "path": "LICENSE-MIT",
+      "bytes": 1100,
+      "sha256": "360c12b61568ef50808e731c98ae84110ea6f674dc34ac1ecb05d7abb9a6079a",
+      "github_blob_sha": "0a90804b023cb36803aedb28f295c197586ddd43",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/LICENSE-MIT"
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "github_blob_sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/LICENSE-APACHE"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 2566,
+      "sha256": "85c1df10470b1a4a783585cc4c39b0c5ee7c907b662d3a0ca6767c9e2339764f",
+      "github_blob_sha": "a0baaa27961fd540dfe7a4e313c6002a579cc5dc",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/NOTICE"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "bytes": 3143,
+      "sha256": "6d00d0aff9bf9268b2d6ad43abdce46e218de694aea071c37b8e67dd6089446a",
+      "github_blob_sha": "96dff6a9e3d27c13d56fc4a16ed9f04fc5a90cc5",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/ATTRIBUTION.md"
+    },
+    {
+      "path": "docs/cli.md",
+      "bytes": 12560,
+      "sha256": "d52334011bbd6ac26d894c0ed5b09acea0f16d719f02cf079702c2e25dfb0424",
+      "github_blob_sha": "699b6ba27d7eb35b2450b7131986c02799d6cf1c",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/docs/cli.md"
+    },
+    {
+      "path": "docs/mcp.md",
+      "bytes": 138215,
+      "sha256": "63e0dfb01d5bcee5119c395c3a621c1a4dcd43766f4600fa21ee086e0d9d2c88",
+      "github_blob_sha": "dfea95cc2147e55ae04a0d132630c2fd88a61ba4",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/docs/mcp.md"
+    },
+    {
+      "path": "apps/figcraft-cli/src/args.rs",
+      "bytes": 5473,
+      "sha256": "e26814922cd581f058e14f989f654aaea6d335f8e2015a4d3b0fb9d9455d9097",
+      "github_blob_sha": "4c162dbb5be61d182cd2a8dd92d801770d2eb351",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/apps/figcraft-cli/src/args.rs"
+    },
+    {
+      "path": "apps/figcraft-cli/src/main.rs",
+      "bytes": 13210,
+      "sha256": "fde8d6f84a70d2b751f994797ae42ff07f871d2430d41416e5c0f5f2a4c2852c",
+      "github_blob_sha": "badc5bc30613bfa776368015ea48549756e87451",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/apps/figcraft-cli/src/main.rs"
+    },
+    {
+      "path": "crates/mcp/src/tools.rs",
+      "bytes": 38577,
+      "sha256": "567100c75a05c3ed77d2dc6e61a7e965c64f2272f9bf296830f5ce6bc37bd2f7",
+      "github_blob_sha": "7714da5a3457691ccf57d496461c382bd641649e",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/mcp/src/tools.rs"
+    },
+    {
+      "path": "crates/mcp/src/headless.rs",
+      "bytes": 16196,
+      "sha256": "9a7fa5e4aee22877410679e322a76d2700d7cffa77fa7211d10093319d9563ba",
+      "github_blob_sha": "fcdb21a353a3630b7d5c936c5de6f19aa055bb9f",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/mcp/src/headless.rs"
+    },
+    {
+      "path": "crates/mcp/src/server.rs",
+      "bytes": 11550,
+      "sha256": "a9118424666fbe81dbdef5884ecc2da2724fcdab2784b201e131242167fa4e02",
+      "github_blob_sha": "aad3530eb35fb3d1556fd7f47d3335333abbd829",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/mcp/src/server.rs"
+    },
+    {
+      "path": "crates/mcp/src/backend.rs",
+      "bytes": 7814,
+      "sha256": "44a464567a4efcfc9ee6efdbe4d73bc3fda7820311b16b2c1c32880be22b343e",
+      "github_blob_sha": "f2021cc6cfc325998e4579934ff33f0f86620cee",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/mcp/src/backend.rs"
+    },
+    {
+      "path": "crates/doc/src/lib.rs",
+      "bytes": 47794,
+      "sha256": "8b156671333d41e780919a206a4526c2e4603998981396acb8fc8615a6215338",
+      "github_blob_sha": "d131b2f083ed28502abd64504d226ab738237543",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/doc/src/lib.rs"
+    },
+    {
+      "path": "crates/doc/src/node.rs",
+      "bytes": 29879,
+      "sha256": "f793748100a4b7c45710724ca6f2af71e878770dc18e05053d94d1dc0d9ac260",
+      "github_blob_sha": "00f7d5599bfef05c3fafbb20296c4c44c5aae688",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/doc/src/node.rs"
+    },
+    {
+      "path": "crates/doc/src/props.rs",
+      "bytes": 51526,
+      "sha256": "aa1231f824d8009bbd31553b0f6561e34478eaf6c9ff595156a8080f92f66455",
+      "github_blob_sha": "4f6491c1c07733eed0ce53bfcfbe1b58f5db2c33",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/doc/src/props.rs"
+    },
+    {
+      "path": "crates/doc/src/styles.rs",
+      "bytes": 10847,
+      "sha256": "048c75696a64c90cc76632dc2b565d6a046341a81e7c90f760d5ebc9451025ea",
+      "github_blob_sha": "a9cad14abe7df8082d9f53e9d5841a3af74b975d",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/doc/src/styles.rs"
+    },
+    {
+      "path": "crates/format/src/lib.rs",
+      "bytes": 35800,
+      "sha256": "ee62a2e545a6b55d5b6d85ba5016788bd29229eb3e22d162ebd544b686722c9c",
+      "github_blob_sha": "9f7e51bc4f8aa4d192ab35bba554a7288428327d",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/format/src/lib.rs"
+    },
+    {
+      "path": "crates/engine/src/cmd/file.rs",
+      "bytes": 83177,
+      "sha256": "39a4072e3b0a6b2dbc99491e47b18c4308aefb3cbb2dbeb58261be6a4c887758",
+      "github_blob_sha": "7380711fe50c1425cb1bdcc2a7d9ef15e3b574ea",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/engine/src/cmd/file.rs"
+    },
+    {
+      "path": "crates/engine/src/inspect.rs",
+      "bytes": 15865,
+      "sha256": "5ac5c3b5425e9bb89b4d0370b3dc3641b87cd604e82d67a57cc0d1b8d4b427dc",
+      "github_blob_sha": "a6973f0131961368334f8161bf238eaaa8152a8c",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/engine/src/inspect.rs"
+    },
+    {
+      "path": "crates/doc/src/text.rs",
+      "bytes": 32567,
+      "sha256": "e7f6a10e9f04b2c14c0a5187144106a1e13199c57eb90b37294caec6921a7463",
+      "github_blob_sha": "458426ad7f80f26e166dfdd113f7be2b571e2aa5",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/doc/src/text.rs"
+    },
+    {
+      "path": "crates/doc/src/proto.rs",
+      "bytes": 36406,
+      "sha256": "2bc353dfa795662bb413b610d380848543879e5fa739b4b274da29d280fdeb2f",
+      "github_blob_sha": "a844774c5db17cb5d98b3447da88d05cdd120ed6",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/doc/src/proto.rs"
+    },
+    {
+      "path": "crates/geom/src/lib.rs",
+      "bytes": 11849,
+      "sha256": "04cf8faad1b8d88744194831700f9175689988bf19284d99c0bd641c2a3db843",
+      "github_blob_sha": "e0a4dde06b570730a2191cfee484f29a6bd0ca50",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/geom/src/lib.rs"
+    },
+    {
+      "path": "crates/engine/src/file_access.rs",
+      "bytes": 12640,
+      "sha256": "bd8ef60a85c38e1e5e338a67e5253697b11105a3c0087adf2d934a68ec02d3a5",
+      "github_blob_sha": "709b34a71b77df0efa51c681beadd8187d5d9e0b",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/engine/src/file_access.rs"
+    },
+    {
+      "path": "crates/color/src/lib.rs",
+      "bytes": 24481,
+      "sha256": "1311858af8b055801d6bd1214db8f040e71a227827ad20ff2140d40718291f27",
+      "github_blob_sha": "fdad0fa705b018b0a38486e63a57542067602e56",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/color/src/lib.rs"
+    },
+    {
+      "path": "crates/svg/src/lib.rs",
+      "bytes": 52783,
+      "sha256": "779c0adc72170deed632c0187cded56806d857f93f87dbeda91bae0c9e991ba0",
+      "github_blob_sha": "55176aaf72ba29052935d15d1b04bd96b87678fe",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/svg/src/lib.rs"
+    },
+    {
+      "path": "crates/pdf/src/lib.rs",
+      "bytes": 10232,
+      "sha256": "3621f88fd9c3ba1cbe47680b020d17573987a3e2d8791e3545b3b2910552508c",
+      "github_blob_sha": "bfd85689e48924a265e3f8d50cb97c7db4173303",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/pdf/src/lib.rs"
+    },
+    {
+      "path": "crates/pdf/src/text.rs",
+      "bytes": 9653,
+      "sha256": "1340f34f5f8565a58a907aa2919c2c84746311a88346ff4e6e4cd634ce88ab4f",
+      "github_blob_sha": "cb2ec7a2ec26d07112bb922851fc9f7f8d77cb0e",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/pdf/src/text.rs"
+    }
+  ]
+}

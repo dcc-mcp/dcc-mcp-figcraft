@@ -1,0 +1,21 @@
+{
+  "repository": "storytold/pdfcraft",
+  "source_commit": "53199fb4fa36f3c95b539add6218c57aeb2f823c",
+  "tag": "v0.13.0",
+  "adapter_repository": "dcc-mcp/dcc-mcp-pdfcraft",
+  "adapter_commit": "60374134f3d1fcd0365c79b867291f537671654b",
+  "adapter_is_private": false,
+  "license_receipts": {
+    "LICENSE-MIT": "cd7032ea33b71427f188e34ffb4aee9d6868a57fd196037c5c8b2be03a2a0352",
+    "LICENSE-APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "NOTICE": "496946cff190a3fec32fe0241ea60d40539c73a9da1865073eb0c73ee822c8d5"
+  },
+  "license": "Root code MIT OR Apache-2.0; third-party components and marks have separate terms. CLI only; no vendor runtime bundled.",
+  "archive": "pdfcraft-cli-0.13.0-linux-x86_64.tar.gz",
+  "archive_bytes": 31200527,
+  "archive_sha256": "fd40f80157856cadd4348a464ef0acde8f19894d831d78e9823708ecf70a3352",
+  "cli_bytes": 63538224,
+  "cli_sha256": "2283260fc06a2cadc32c2836fcdd29ed2996418ab3c03291e01a3d20328d157e",
+  "local_audit_vendor_executed": false,
+  "local_audit_cli_extracted_to_disk": false
+}
