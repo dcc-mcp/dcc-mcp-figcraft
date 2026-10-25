@@ -308,8 +308,14 @@ class NativeSession:
                             logical, MAX_PROJECT_BYTES if kind == "project" else 16 * 1024 * 1024
                         )
                         if kind == "project":
+                            profile = inspect_project(data)
                             result["project_profile"] = {
-                                key: value for key, value in inspect_project(data).items() if key != "document"
+                                key: value for key, value in profile.items() if key not in {"document", "nodes"}
+                            }
+                            # Core's Python/Rust JSON bridge requires object
+                            # keys to be strings. Internal owned ids stay ints.
+                            result["project_profile"]["nodes"] = {
+                                str(identifier): node for identifier, node in profile["nodes"].items()
                             }
                         elif kind == "png":
                             result["format_profile"] = inspect_png(data)
