@@ -1,0 +1,4 @@
+# Audited upstream notices are byte receipts; Windows must not rewrite them.
+docs/upstream/LICENSE-MIT -text
+docs/upstream/LICENSE-APACHE -text
+docs/upstream/NOTICE -text

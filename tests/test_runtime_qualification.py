@@ -23,6 +23,12 @@ def test_each_persisted_license_matches_qualified_bytes():
         assert hashlib.sha256(data).hexdigest() == digest
 
 
+def test_audited_notice_bytes_are_not_rewritten_by_platform_checkout():
+    attributes = (Path(__file__).parents[1] / ".gitattributes").read_text().splitlines()
+    for name in LICENSES:
+        assert f"docs/upstream/{name} -text" in attributes
+
+
 def test_consumer_pins_existing_public_owner_and_the_same_audited_official_runtime():
     import fetch_pdfcraft_consumer_runtime as runtime
     from pdfcraft_consumer import ADAPTER_COMMIT

@@ -186,7 +186,17 @@ class NativeSession:
                 integer(props.get("fontSize", 12), 6, 64)
                 if props.get("textAutoResize", "none") != "none":
                     raise ValueError("only fixed-size text is admitted")
-                args["props"] = dict(props, textAutoResize="none", fontFamily="Inter", fontStyle="Regular")
+                # v0.10 node.create auto-sizes text before applying props.
+                # Its geometry-first props pass must receive the same validated
+                # box so the requested fixed height is not lost to that step.
+                args["props"] = dict(
+                    props,
+                    width=args["width"],
+                    height=args["height"],
+                    textAutoResize="none",
+                    fontFamily="Inter",
+                    fontStyle="Regular",
+                )
             elif "text" in args:
                 raise ValueError("text payload belongs only to text layers")
             return args, None

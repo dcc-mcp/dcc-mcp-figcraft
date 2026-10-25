@@ -206,6 +206,20 @@
       "sha256": "1340f34f5f8565a58a907aa2919c2c84746311a88346ff4e6e4cd634ce88ab4f",
       "github_blob_sha": "cb2ec7a2ec26d07112bb922851fc9f7f8d77cb0e",
       "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/pdf/src/text.rs"
+    },
+    {
+      "path": "crates/engine/src/cmd/create.rs",
+      "bytes": 19772,
+      "sha256": "fb20060dcb6f15feb9ec640ecc72d4b2a9899446c6cf4a4818560bb173ac4f82",
+      "github_blob_sha": "3a9f6d67f7b86b635273216f0e145ec7b2cfcd18",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/engine/src/cmd/create.rs"
+    },
+    {
+      "path": "crates/engine/src/cmd/props.rs",
+      "bytes": 62236,
+      "sha256": "e4eabc6989937257fde064822ba12ccc54a93bc00817596b5078cfecb7a3ee5e",
+      "github_blob_sha": "f180b53c8c4cb90f26b1a8276293e18ac2419484",
+      "source": "https://github.com/storytold/figcraft/blob/80f916326fb94f3a88cb24e64f396f564a0ebc06/crates/engine/src/cmd/props.rs"
     }
   ]
 }

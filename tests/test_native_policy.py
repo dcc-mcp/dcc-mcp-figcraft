@@ -86,6 +86,7 @@ def test_generic_ui_code_and_plugin_operations_never_reach_peer(session, operati
         {"type": "text", "parent": 2, "text": "original", "props": {"fontFamily": "/outside/font.ttf"}},
         {"type": "text", "parent": 2, "text": "original", "props": {"textAutoResize": "widthAndHeight"}},
         {"type": "text", "parent": 2, "text": "x" * 257},
+        {"type": "text", "parent": 2, "text": "original", "props": {"height": 999}},
     ],
 )
 def test_create_refuses_external_payloads_unbounded_geometry_and_unowned_parent(session, arguments):
@@ -105,7 +106,13 @@ def test_create_reads_back_actual_identity_geometry_and_text_before_admitting_id
     )
     assert result["ok"] and 3 in session._nodes
     sent = session.client.calls[0][1]
-    assert sent["props"] == {"textAutoResize": "none", "fontFamily": "Inter", "fontStyle": "Regular"}
+    assert sent["props"] == {
+        "width": 200,
+        "height": 32,
+        "textAutoResize": "none",
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+    }
 
 
 def test_incorrect_native_readback_preserves_raw_and_revokes_reuse(session):
@@ -151,6 +158,41 @@ def test_completed_mutating_native_error_revokes_without_replay_or_hiding_it(ses
     session.client.result = raw
     result = session.call("create_node", {"type": "frame", "width": 16, "height": 16})
     assert result["outcome"] == "native_error" and result["native"] == raw
+    assert session.state == "indeterminate" and len(session.client.calls) == 1
+
+
+def test_first_real_native_auto_height_mismatch_stays_a_hard_failure_after_mapping_fix(session):
+    # Essential fields of the original v0.10 CI response: its first creation
+    # auto-sized a requested24-high text layer to15 before applying fixed mode.
+    node = {
+        "id": 5,
+        "type": "TEXT",
+        "x": 16,
+        "y": 120,
+        "width": 224,
+        "height": 15,
+        "characters": "ORBIT / 01",
+        "textAutoResize": "none",
+    }
+    raw = {"isError": False, "content": [{"type": "text", "text": json.dumps({"id": 5, "node": node})}]}
+    session.client.result = raw
+    result = session.call(
+        "create_node",
+        {
+            "type": "text",
+            "parent": 2,
+            "x": 16,
+            "y": 120,
+            "width": 224,
+            "height": 24,
+            "text": "ORBIT / 01",
+            "props": {"fontSize": 16, "fill": "#202020"},
+        },
+    )
+    sent = session.client.calls[0][1]
+    assert sent["height"] == sent["props"]["height"] == 24 and sent["width"] == sent["props"]["width"] == 224
+    assert result["native"] == raw and result["outcome"] == "indeterminate"
+    assert "geometry readback differs" in result["postcondition_error"]["message"]
     assert session.state == "indeterminate" and len(session.client.calls) == 1
 
 

@@ -51,10 +51,10 @@ def resolve_cli(configured: str | Path | None = None) -> tuple[Path | None, str]
             if not isinstance(location, str) or not Path(location).is_absolute():
                 continue
             recorded = Path(location)
-            if recorded.name.lower() in {"figcraft", "figcraft.exe"}:
-                roots = [recorded.parent]
-            elif recorded.is_dir():
+            if recorded.is_dir():
                 roots = [recorded / "bin", recorded]
+            elif recorded.is_file() and recorded.name.lower() in {"figcraft", "figcraft.exe"}:
+                roots = [recorded.parent]
             else:
                 roots = []
             for root in roots:

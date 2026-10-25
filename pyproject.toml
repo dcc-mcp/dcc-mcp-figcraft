@@ -26,7 +26,7 @@ packages = ["src/dcc_mcp_figcraft"]
 artifacts = ["src/dcc_mcp_figcraft/skills/**"]
 
 [tool.hatch.build.targets.sdist]
-include = ["/src", "/tests", "/scripts/*.py", "/docs/*.md", "/docs/runtime-qualification.json", "/docs/pdfcraft-consumer-qualification.json", "/docs/upstream/LICENSE-MIT", "/docs/upstream/LICENSE-APACHE", "/docs/upstream/NOTICE", "/docs/upstream/source-receipts.json", "/pyproject.toml", "/README.md", "/LICENSE", "/NOTICE", "/AGENTS.md"]
+include = ["/src", "/tests", "/scripts/*.py", "/docs/*.md", "/docs/runtime-qualification.json", "/docs/pdfcraft-consumer-qualification.json", "/docs/upstream/LICENSE-MIT", "/docs/upstream/LICENSE-APACHE", "/docs/upstream/NOTICE", "/docs/upstream/source-receipts.json", "/pyproject.toml", "/README.md", "/LICENSE", "/NOTICE", "/AGENTS.md", "/.gitattributes"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests", "scripts"]
