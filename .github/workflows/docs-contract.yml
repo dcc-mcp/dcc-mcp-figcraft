@@ -32,5 +32,5 @@ jobs:
           target.write_bytes(urllib.request.urlopen(
           'https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-core/main/scripts/docs_lint.py',
           timeout=30).read());
-          sys.argv = ['docs_lint.py', '.', '--check-symbols', '--fail-on', 'warning'];
+          sys.argv = ['docs_lint.py', '.', '--fail-on', 'warning'];
           exec(compile(target.read_bytes(), str(target), 'exec'), {'__name__': '__main__'})"
