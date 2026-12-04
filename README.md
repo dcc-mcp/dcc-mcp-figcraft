@@ -5,7 +5,7 @@ official FigCraft MCP engine. This is a private `0.1.0.dev0` review candidate;
 native qualification is pending. Existing Figma and Penpot adapters/services
 have separate owners and are not dependencies of this package.
 
-Python>=3.10 uses DCC-MCP Core>=0.20.44,<0.21 and the official MCP Python SDK.
+Python>=3.10 uses DCC-MCP Core>=0.22.2,<0.23 and the official MCP Python SDK. Python 3.7 compatibility remains an organization-wide constraint for the shared Core line; this independent adapter explicitly requires Python 3.10 or newer.
 The upstream application remains Rust. Reuse a suitable DCC-MCP Runtime when
 deploying this external adapter; it does not install an interpreter/framework
 inside FigCraft or create an aggregate Craft runtime.
@@ -36,6 +36,36 @@ native snapshot for a fresh process. Thumbnails/images/history/branches/librarie
 prototype links, rich linked text and unknown fields are not forwarded. This
 preserves the reviewed editable document, not ZIP byte identity. Experimental
 `.fig` interchange and Figma binary compatibility are not claimed.
+
+## Install and control path
+
+Use the official DCCMCP CLI as the standard installation and control path for
+agent workflows. The installer provides `dccmcp`; older installations may also
+expose `dcc-mcp-cli` as a compatibility alias.
+
+```sh
+# Linux/macOS: download and review the official installer
+curl -fL https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.sh -o install-cli.sh
+sh ./install-cli.sh
+
+# Windows PowerShell: download and review the official installer
+Invoke-WebRequest https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.ps1 -OutFile .\install-cli.ps1
+& .\install-cli.ps1
+```
+
+Keep the installed CLI current and confirm the runtime before operating this
+adapter:
+
+```sh
+dccmcp update check
+dccmcp update apply
+dccmcp doctor
+```
+
+`update apply` stages the next CLI launch; it does not replace a running
+`dcc-mcp-server`. This adapter remains an independently maintained, unreleased
+candidate. Do not install it through a marketplace source or treat this section
+as a production release announcement.
 
 ## Run
 
