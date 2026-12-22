@@ -1,4 +1,5 @@
 import json
+import subprocess
 from pathlib import Path
 
 from fetch_qualification_runtime import ARCHIVE_BYTES, ARCHIVE_SHA, CLI_BYTES, CLI_SHA, COMMIT, LICENSES, TAG
@@ -27,6 +28,27 @@ def test_audited_notice_bytes_are_not_rewritten_by_platform_checkout():
     attributes = (Path(__file__).parents[1] / ".gitattributes").read_text().splitlines()
     for name in LICENSES:
         assert f"docs/upstream/{name} -text" in attributes
+
+
+def test_exact_implementation_source_receipts_match_audited_upstream_blobs():
+    """Bind the exact command/property implementation behind the text-geometry fix."""
+    import base64
+    import hashlib
+
+    receipts = json.loads((Path(__file__).parents[1] / "docs/upstream/source-receipts.json").read_text())
+    by_path = {row["path"]: row for row in receipts["files"]}
+    for path in ("crates/engine/src/cmd/create.rs", "crates/engine/src/cmd/props.rs"):
+        row = by_path[path]
+        assert row["source"] == (f"https://github.com/{receipts['repository']}/blob/{COMMIT}/{path}")
+        data = base64.b64decode(
+            subprocess.run(
+                ["gh", "api", f"repos/{receipts['repository']}/git/blobs/{row['github_blob_sha']}", "--jq", ".content"],
+                capture_output=True,
+                check=True,
+            ).stdout
+        )
+        assert len(data) == row["bytes"]
+        assert hashlib.sha256(data).hexdigest() == row["sha256"]
 
 
 def test_consumer_pins_existing_public_owner_and_the_same_audited_official_runtime():
