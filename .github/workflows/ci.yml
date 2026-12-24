@@ -82,6 +82,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/fetch_qualification_runtime.py --output runtime/figcraft-qualification
+      - name: Verify implementation source receipts at the audited upstream commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/verify_implementation_receipts.py
       - name: Actual native static project save and fresh owned reopen with independent geometry/pixels/text
         run: >-
           python scripts/native_acceptance.py

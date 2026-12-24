@@ -29,6 +29,22 @@ def test_audited_notice_bytes_are_not_rewritten_by_platform_checkout():
         assert f"docs/upstream/{name} -text" in attributes
 
 
+def test_exact_implementation_source_receipts_bind_audited_upstream_paths():
+    """Bind the exact command/property implementation behind the text-geometry fix offline."""
+    receipts = json.loads((Path(__file__).parents[1] / "docs/upstream/source-receipts.json").read_text())
+    assert receipts["repository"] == "storytold/figcraft"
+    assert receipts["commit"] == COMMIT
+    by_path = {row["path"]: row for row in receipts["files"]}
+    assert len(by_path) == len(receipts["files"])
+    for path, blob_sha, size in (
+        ("crates/engine/src/cmd/create.rs", "3a9f6d67f7b86b635273216f0e145ec7b2cfcd18", 19772),
+        ("crates/engine/src/cmd/props.rs", "f180b53c8c4cb90f26b1a8276293e18ac2419484", 62236),
+    ):
+        row = by_path[path]
+        assert row["source"] == f"https://github.com/{receipts['repository']}/blob/{COMMIT}/{path}"
+        assert (row["github_blob_sha"], row["bytes"]) == (blob_sha, size)
+
+
 def test_consumer_pins_existing_public_owner_and_the_same_audited_official_runtime():
     import fetch_pdfcraft_consumer_runtime as runtime
     from pdfcraft_consumer import ADAPTER_COMMIT
